@@ -1,7 +1,7 @@
 {
   "format": "stream-multichat.kill-switch",
-  "serial": 86,
-  "issuedAt": "2026-12-19T10:03:00Z",
+  "serial": 87,
+  "issuedAt": "2026-12-20T10:09:19Z",
   "recent": [
     "0.1.0-beta.34",
     "0.1.0-beta.33"
