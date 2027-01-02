@@ -1,7 +1,7 @@
 {
   "format": "stream-multichat.extensions",
-  "serial": 13,
-  "issuedAt": "2027-01-02T01:54:17Z",
+  "serial": 14,
+  "issuedAt": "2027-01-02T02:20:30Z",
   "extensions": [
     {
       "id": "anti-spam-golpes",
