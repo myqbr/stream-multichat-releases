@@ -13,7 +13,7 @@
   <body>
     <header>
       <h1>Política de privacidade</h1>
-      <p class="updated">Stream Multichat · atualizada em 3 de outubro de 2026</p>
+      <p class="updated">Stream Multichat · atualizada em 2 de janeiro de 2027</p>
     </header>
     <main>
       <div class="summary">
@@ -45,7 +45,6 @@
       <p>
         O Stream Multichat é um aplicativo gratuito para Windows que junta o chat ao vivo de canais
         da Twitch e da Kick numa janela só, com moderação, automações e recursos de IA opcionais.
-        Está em versão beta.
       </p>
       <p>
         Dúvidas, pedidos sobre os seus dados ou problemas de privacidade: abra uma issue em
@@ -80,6 +79,25 @@
           gravados, e <strong>só as últimas 24 horas ficam guardadas</strong>.
         </li>
         <li>
+          <strong>Corretor ortográfico.</strong> Os dicionários (português do Brasil e inglês) vêm
+          dentro do app, e a conferência do campo de mensagem acontece no seu computador: o que você
+          escreve não é enviado a ninguém e nenhum dicionário é baixado. As palavras que você
+          adiciona ao dicionário ficam só neste computador e não entram nos backups.
+        </li>
+        <li>
+          <strong>Extensões.</strong> Quais extensões estão instaladas, os valores do formulário de
+          cada uma e o estado do modo de simulação ficam num arquivo na pasta de dados do app, e os
+          pacotes baixados e os dados que uma extensão guarda para si ficam em pastas dela, só neste
+          computador. No backup vão apenas a lista, os valores e o modo de simulação: o código das
+          extensões não vai, porque é baixado de novo na importação. As extensões que acompanham o
+          app não enviam dado seu a ninguém.
+        </li>
+        <li>
+          <strong>A atualização ao abrir.</strong> Para não repetir uma instalação que falhou, o app
+          guarda no seu computador a última versão que tentou instalar e a hora. Não há nome, conta
+          nem endereço IP nesse registro, e ele não é enviado a ninguém.
+        </li>
+        <li>
           <strong>O seu aceite.</strong> Na primeira abertura o app pede que você aceite os termos
           de uso e esta política, e sem o aceite ele não abre. O app guarda, só neste computador, a
           versão que você aceitou, a data e a hora e a versão do app, sem nome, conta nem endereço
@@ -103,9 +121,16 @@
               <td>Twitch e Kick</td>
               <td>
                 Os pedidos feitos com a sua conta: ler o chat, enviar mensagens e moderar quando
-                você manda ou quando uma regra sua manda.
+                você manda, quando uma regra sua manda ou quando uma extensão que você instalou e
+                ligou manda. Para ler o chat da Kick, o app também pergunta ao endereço do próprio
+                site da Kick qual chave do serviço de tempo real usar; essa pergunta leva um
+                identificador aleatório criado a cada vez que o app abre, sem relação com a sua
+                conta.
               </td>
-              <td>É o que o app faz. Os dados são tratados pelas políticas de cada plataforma.</td>
+              <td>
+                É o que o app faz. A Twitch e a Kick veem o endereço IP, como em qualquer acesso, e
+                os dados são tratados pelas políticas de cada plataforma.
+              </td>
             </tr>
             <tr>
               <td>Servidor de login (Cloudflare Workers)</td>
@@ -137,10 +162,18 @@
             </tr>
             <tr>
               <td>GitHub</td>
-              <td>O app procura versões novas no repositório público de releases.</td>
               <td>
-                Atualização automática. O GitHub vê o endereço IP de quem verifica. Nada é instalado
-                sem o seu clique.
+                O app lê, no repositório público de releases, o arquivo das versões novas, o arquivo
+                que diz quais versões do app podem rodar ou têm uma correção urgente (conferido a
+                cada 15 minutos enquanto o app roda) e o catálogo de extensões, e baixa o instalador
+                ou os pacotes das extensões que você pedir ou deixar atualizar sozinhas.
+              </td>
+              <td>
+                Atualização do app, bloqueio de versões com problema, aviso de correção urgente e
+                extensões. O GitHub vê o endereço IP de quem verifica. Tudo o que é baixado tem a
+                assinatura conferida antes de ser usado. Ao abrir o app por você, ele instala a
+                atualização que encontrar (dá para desligar em Configurações); quando é o Windows
+                que abre o app, nada é instalado sem o seu clique.
               </td>
             </tr>
             <tr>
@@ -160,17 +193,19 @@
               </td>
             </tr>
             <tr>
-              <td>Google (só quando você usa <code>/search</code>)</td>
+              <td>O buscador que você escolher (só quando você usa <code>/search</code>)</td>
               <td>
                 O termo que você digita. O painel de pesquisa carrega a página de resultados do
-                Google dentro do app, e o Google recebe o termo e o que qualquer site recebe de um
-                navegador: o endereço IP, o idioma e o tipo de navegador. O app não manda ao Google
-                o chat, as suas contas nem o nome do app.
+                buscador escolhido dentro do app, e esse buscador recebe o termo e o que qualquer
+                site recebe de um navegador: o endereço IP, o idioma e o tipo de navegador. O app
+                não manda ao buscador o chat, as suas contas nem o nome do app. O buscador é o
+                Google, a menos que você escolha o DuckDuckGo ou o Bing (da Microsoft) em
+                Configurações → Chat.
               </td>
               <td>
-                Mostrar o resultado da pesquisa. Vale a política de privacidade do Google. O que a
-                página guarda (cookies, dados locais e cache) fica só na memória e é apagado quando
-                você fecha o painel.
+                Mostrar o resultado da pesquisa. Vale a política de privacidade do buscador
+                escolhido. O que a página guarda (cookies, dados locais e cache) fica só na memória
+                e é apagado quando você fecha o painel.
               </td>
             </tr>
             <tr>
@@ -236,6 +271,19 @@
               <td>
                 Até você apagar a pasta do app. Nada é enviado: o registro vale só nesta máquina.
               </td>
+            </tr>
+            <tr>
+              <td>Extensões instaladas, seus valores e os dados que cada uma guarda</td>
+              <td>Arquivos e pastas no seu computador</td>
+              <td>
+                Até você desinstalar a extensão (isso apaga tudo dela) ou apagar a pasta do app.
+                Nada é enviado.
+              </td>
+            </tr>
+            <tr>
+              <td>Registro da última tentativa de instalar uma atualização</td>
+              <td>Arquivo no seu computador</td>
+              <td>Até você apagar a pasta do app. Nada é enviado.</td>
             </tr>
             <tr>
               <td>Tokens de login</td>
