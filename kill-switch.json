@@ -1,9 +1,9 @@
 {
   "format": "stream-multichat.kill-switch",
-  "serial": 100,
-  "issuedAt": "2027-01-01T12:49:57Z",
+  "serial": 101,
+  "issuedAt": "2027-01-02T01:22:32Z",
   "recent": [
-    "0.1.0-beta.35",
-    "0.1.0-beta.34"
+    "0.1.0-beta.36",
+    "0.1.0-beta.35"
   ]
 }
