@@ -1,9 +1,14 @@
 {
   "format": "stream-multichat.kill-switch",
-  "serial": 102,
-  "issuedAt": "2027-01-02T02:19:59Z",
+  "serial": 103,
+  "issuedAt": "2027-01-02T02:24:59Z",
   "recent": [
     "1.0.0",
     "0.1.0-beta.36"
-  ]
+  ],
+  "blockBelow": "1.0.0",
+  "messages": {
+    "pt-BR": "Saímos do beta! Atualize para a versão 1.0.0 para continuar.",
+    "en": "We are out of beta! Update to version 1.0.0 to keep going."
+  }
 }
