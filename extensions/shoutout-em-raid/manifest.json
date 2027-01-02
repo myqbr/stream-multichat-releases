@@ -5,7 +5,7 @@
     "pt-BR": "Shoutout em raid",
     "en": "Raid shoutout"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Stream Multichat",
   "summary": {
     "pt-BR": "Quando um canal faz raid, pergunta se você quer dar um shoutout e dá com um clique.",
@@ -129,8 +129,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "e9bdb54a69f55d407955b5b19938e387ed75bfc68ecd551ba04c578360ebf3c7",
-      "bytes": 3880
+      "sha256": "714e8006427c475587dde902f5fc1fac98e59d1c91d8d80c0280aaab59a29c27",
+      "bytes": 3860
     }
   ]
 }

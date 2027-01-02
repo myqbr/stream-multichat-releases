@@ -2,7 +2,7 @@ Object.defineProperties(exports, {
 	__esModule: { value: true },
 	[Symbol.toStringTag]: { value: "Module" }
 });
-//#region extensions/destacar-no-chat/src/index.ts
+// extensions/destacar-no-chat/src/index.ts
 /** The characters a word is made of: a "whole word" has none of them right before or after it. */
 var WORD_CHARACTERS = "\\p{L}\\p{N}_";
 var DIACRITICS = /\p{Diacritic}/gu;
@@ -78,7 +78,6 @@ var activate = (api) => {
 		stopValues();
 	};
 };
-//#endregion
 exports.activate = activate;
 exports.default = activate;
 exports.compileWords = compileWords;

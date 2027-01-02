@@ -2,7 +2,7 @@ Object.defineProperties(exports, {
 	__esModule: { value: true },
 	[Symbol.toStringTag]: { value: "Module" }
 });
-//#region extensions/shoutout-em-raid/src/index.ts
+// extensions/shoutout-em-raid/src/index.ts
 var MIN_CONFIRM_SECONDS = 3;
 var MAX_CONFIRM_SECONDS = 300;
 var LOGIN = /^[A-Za-z0-9_]{1,25}$/;
@@ -111,7 +111,6 @@ var activate = (api) => {
 		waits.clear();
 	};
 };
-//#endregion
 exports.activate = activate;
 exports.default = activate;
 exports.raidViewers = raidViewers;

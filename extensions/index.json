@@ -1,31 +1,31 @@
 {
   "format": "stream-multichat.extensions",
-  "serial": 12,
-  "issuedAt": "2026-11-28T08:25:17Z",
+  "serial": 13,
+  "issuedAt": "2027-01-02T01:54:17Z",
   "extensions": [
     {
       "id": "anti-spam-golpes",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "manifestPath": "anti-spam-golpes/manifest.json",
-      "manifestSha256": "fba162d46a99c9a59ca622de2027f82b1a14bcf67a120b7fb46d6e0a803ac7d9"
+      "manifestSha256": "74ef09a9ae1dc0dcc72815c4c850423264ca74b7d874bcbbc2328713b903aef8"
     },
     {
       "id": "aviso-de-live",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manifestPath": "aviso-de-live/manifest.json",
-      "manifestSha256": "53911c60444819aa459b66854e6491d003211b00315ee507237ead83396b6f4e"
+      "manifestSha256": "156888c1971b6fdb52a2a54bddfa820691f81af09838b4b2553258361089ff21"
     },
     {
       "id": "destacar-no-chat",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "manifestPath": "destacar-no-chat/manifest.json",
-      "manifestSha256": "b585bf513e863a928c39e0070ce27bb1e8ed43e7aef5e7fceaf371b8373d30f2"
+      "manifestSha256": "d4d4b4dbb2268096a1e698c8980fe9901a1124d5357d2d3cb48e5f1fea6d8ec2"
     },
     {
       "id": "shoutout-em-raid",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "manifestPath": "shoutout-em-raid/manifest.json",
-      "manifestSha256": "bd8e46dbe8076a7883a7467aa2b3d7f9724dd8f84e15f94fef89f36b54e63060"
+      "manifestSha256": "d4f9434d91d678b58263f8d28ec25c9a992ee94abfa204de8c48ff78ba8df755"
     }
   ]
 }

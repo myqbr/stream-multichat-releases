@@ -2,7 +2,7 @@ Object.defineProperties(exports, {
 	__esModule: { value: true },
 	[Symbol.toStringTag]: { value: "Module" }
 });
-//#region src/shared/automation/plain-text.ts
+// src/shared/automation/plain-text.ts
 var LINK = /\b(?:https?:\/\/|www\.)\S+|\b[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}\/\S*/gi;
 var REPEATED = /([^\d\s])\1{3,}/gu;
 /**
@@ -21,8 +21,7 @@ var plainText = (text, { maxChars, ellipsis }) => {
 	if (space > 0 && cut.length - space <= 20) cut = cut.slice(0, space);
 	return `${cut.trimEnd()}${ellipsis ? "…" : ""}`;
 };
-//#endregion
-//#region extensions/aviso-de-live/src/index.ts
+// extensions/aviso-de-live/src/index.ts
 /** The sentence when the form's one is empty, and the form's default (a test keeps the two equal). */
 var DEFAULT_MESSAGE = "{canal} ficou ao vivo";
 var ENGLISH_MESSAGE = "{channel} went live";
@@ -177,7 +176,6 @@ var activate = (api) => {
 		stopValues();
 	};
 };
-//#endregion
 exports.DEFAULT_MESSAGE = DEFAULT_MESSAGE;
 exports.MAX_QUEUED_NOTICES = MAX_QUEUED_NOTICES;
 exports.NOTICE_GAP_MS = NOTICE_GAP_MS;

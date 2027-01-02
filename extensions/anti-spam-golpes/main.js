@@ -2,7 +2,7 @@ Object.defineProperties(exports, {
 	__esModule: { value: true },
 	[Symbol.toStringTag]: { value: "Module" }
 });
-//#region extensions/anti-spam-golpes/src/patterns.ts
+// extensions/anti-spam-golpes/src/patterns.ts
 /** The longest text the rules are tried on. A chat line is never longer. */
 var MAX_TEXT = 1e3;
 var LOOK_ALIKES = {
@@ -26,8 +26,7 @@ var prepare = (text) => {
 		letters: plain.replace(/[0134577@$]/g, (char) => LOOK_ALIKES[char] ?? char)
 	};
 };
-//#endregion
-//#region extensions/anti-spam-golpes/src/index.ts
+// extensions/anti-spam-golpes/src/index.ts
 /** A line of a rules field longer than this is ignored (a pattern of that size is a mistake). */
 var MAX_RULE_LENGTH = 300;
 /** Rules read from one field. */
@@ -147,7 +146,6 @@ var activate = (api) => {
 		stopValues();
 	};
 };
-//#endregion
 exports.activate = activate;
 exports.default = activate;
 exports.compileRules = compileRules;

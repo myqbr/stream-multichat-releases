@@ -5,7 +5,7 @@
     "pt-BR": "Destacar no chat",
     "en": "Highlight in chat"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "Stream Multichat",
   "summary": {
     "pt-BR": "Destaca as mensagens que citam suas palavras e, se quiser, toca um som ou lê em voz alta.",
@@ -153,8 +153,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "38b31f1f7bbcd05e79f5bd223bef5332beb030a9e6924858851d4a9677fbdfaf",
-      "bytes": 4019
+      "sha256": "3ce11b4266b5bf7954502577ba6e2706a364289280ba86457a8a36973c7a9a21",
+      "bytes": 3999
     }
   ]
 }

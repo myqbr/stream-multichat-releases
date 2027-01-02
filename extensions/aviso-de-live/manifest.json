@@ -5,7 +5,7 @@
     "pt-BR": "Aviso de live",
     "en": "Live alert"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Stream Multichat",
   "summary": {
     "pt-BR": "Avisa quando um dos seus canais fica ao vivo: com um som, uma voz que diz o que você escrever e um aviso na tela.",
@@ -212,8 +212,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "517acd15c891b4ce7bbba79c035184b1c4196c58baa15fb78e325c9d2a63cc61",
-      "bytes": 7722
+      "sha256": "7201320ed49a2095a79cc4fd7cfc91c9e10df170f8e4659a4f4a43fcf08d5537",
+      "bytes": 7682
     }
   ]
 }

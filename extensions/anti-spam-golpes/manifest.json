@@ -5,7 +5,7 @@
     "pt-BR": "Anti-spam e golpes",
     "en": "Anti-spam and scams"
   },
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "Stream Multichat",
   "summary": {
     "pt-BR": "Modera as mensagens que casam com as suas regras, com regras globais e próprias da Kick e da Twitch.",
@@ -234,8 +234,8 @@
     },
     {
       "path": "main.js",
-      "sha256": "67a4b0f6d9cc53b10328736240578664cbb8bb54a864e305517c418e2815bd24",
-      "bytes": 5829
+      "sha256": "4ee67c8c82b53736a6011555a72baff406965717b86b3eef0613b77542c1a231",
+      "bytes": 5789
     }
   ]
 }
